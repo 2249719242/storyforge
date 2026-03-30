@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find e:AInovelv3StoryForge-Lite -maxdepth 2 -name *.json -o -name *.md -o -name README*)",
+      "Bash(find e:AInovelv3StoryForge-Lite -maxdepth 2 -name QUICKSTART* -o -name *.md -o -name *.txt)",
+      "Bash(pnpm add:*)",
+      "Bash(pnpm.cmd add:*)",
+      "Bash(npm install:*)"
+    ]
+  }
+}

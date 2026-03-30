@@ -1,0 +1,5 @@
+# 虚拟环境
+.venv/
+backend/venv/
+backend/data/
+frontend/node_modules/
